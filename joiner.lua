@@ -1,5 +1,5 @@
--- CROSSAINT MM2 JOINER v2
--- Fixed: watch mode scope bugs, duplicate logic, hit connection
+-- CROSSAINT MM2 JOINER v2.1
+-- Updated: redesigned GUI, Lucide icons, logo (rbxassetid://133732828241667), pill toggles, worker bar
 
 local function geniter(f, s, c)
     if type(f) ~= "function" then

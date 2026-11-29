@@ -1,5 +1,5 @@
--- CROSSAINT MM2 JOINER v2.1
--- Updated: redesigned GUI, Lucide icons, logo (rbxassetid://133732828241667), pill toggles, worker bar
+-- CROSSAINT MM2 JOINER v2.1 [NEW GUI LOADED]
+-- Updated: redesigned GUI, logo, pill toggles, worker bar, anti-afk, reconnect
 
 local function geniter(f, s, c)
     if type(f) ~= "function" then
